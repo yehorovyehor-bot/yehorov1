@@ -1,0 +1,445 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 15px;
+  position: relative;
+  z-index: 2;
+}
+
+body {
+  font-family: "Source Sans 3", sans-serif;
+  background-color: #121212;
+}
+
+h1, h3, p, span {
+  color: #fff;
+}
+
+hr {
+  border: 3px #660202 solid;
+}
+
+header {
+  background-color: #121212;
+  position: relative;
+  padding-bottom: 100px;
+}
+
+header .black_block {
+  position: absolute;
+  width: 45%;
+  height: 100%;
+  background-color: #010101;
+  z-index: 1;
+}
+
+.beer_experience {
+  padding-top: 50px;
+  position: relative;
+  z-index: 2;
+}
+
+.experience_text {
+  width: 100%;
+  max-width: 710px;
+  margin: 0 auto;
+  text-align: center;
+  padding-top: 30px;
+}
+
+.experience_text h1 {
+  font-size: 60px;
+  font-weight: 500;
+  font-family: "Abhaya Libre", serif;
+  margin: 25px 0;
+}
+
+.experience_text p {
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+/* === ABOUT === */
+.about {
+  margin-top: 100px;
+  text-align: center;
+  z-index: 3;
+  position: relative;
+}
+.aboutimg{
+  margin-right: 300px;
+}
+.about h1 {
+  font-size: 40px;
+  margin-top: 10px;
+}
+
+.about img {
+  margin-top: 30px;
+}
+
+.people_page {
+  background-color: #121212;
+  padding: 75px 0;
+}
+
+.people_block {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  text-align: center;
+}
+
+.people_block p {
+  font-size: 24px;
+  max-width: 700px;
+  color: rgba(255, 255, 255, 0.75);
+  line-height: 1.4;
+}
+
+.city_block {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.city_block span {
+  font-size: 16px;
+  background: #f2f2f2;
+  color: #000;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+.auth_block {
+  background-color: #121212;
+  padding-top: 100px;
+}
+
+.auth_con {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 30px;
+}
+
+.auth_con p {
+  font-size: 24px;
+  color: rgba(255, 255, 255, 0.75);
+  line-height: 1.4;
+}
+
+.auth_con img {
+  max-width: 300px;
+}
+
+.auth_block .black_block {
+  margin: 50px auto 0;
+  width: 90%;
+  height: auto;
+  background-color: #000;
+  font-size: 32px;
+  color: rgba(255, 255, 255, 0.20);
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 10px;
+}
+
+.info {
+  background-color: #F1F1F1;
+  width: 100%;
+  padding: 50px 20px;
+  text-align: center;
+  position: relative;
+  top: -100px;
+}
+
+.info h1 {
+  color: #000;
+}
+
+.info p {
+  color: rgba(0, 0, 0, 0.75);
+  font-size: 20px;
+  line-height: 1.4;
+}
+
+.gid {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.gid h1 {
+  font-size: 64px;
+  color: rgba(184, 184, 184, 0.20);
+  font-weight: 800;
+}
+
+.gid p {
+  font-size: 20px;
+  margin-top: 20px;
+  color: #000;
+}
+
+.mobile_block {
+  background-color: #121212;
+  background-image: url(../images/mobile.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+  padding: 70px 0;
+  text-align: center;
+}
+
+.mobile_block h1 {
+  font-size: 32px;
+  font-weight: 600;
+}
+
+.mobile_block h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.8);
+  max-width: 480px;
+  margin: 10px auto;
+}
+
+.mobile_con {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.mobile_con img {
+  width: 45%;
+  max-width: 150px;
+  height: auto;
+}
+
+.typog {
+  background-color: #121212;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.typog h1 {
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+.typog_block {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.typog_block h3 {
+  font-size: 20px;
+}
+
+.typog_block p {
+  font-size: 18px;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.error {
+  background-color: #121212;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.title_con {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.title_con h1 {
+  font-size: 32px;
+}
+
+.title_con p {
+  font-size: 18px;
+  color: rgba(255, 255, 255, 0.75);
+  margin-top: 10px;
+}
+
+.img_error {
+  margin-top: 30px;
+}
+/* === MOBILE ADAPTATION === */
+@media (max-width: 768px) {
+  .experience_text h1 {
+    font-size: 36px;
+  }
+
+  .experience_text p {
+    font-size: 18px;
+  }
+
+  .about h1 {
+    font-size: 28px;
+  }
+
+  .people_block p,
+  .auth_con p {
+    font-size: 18px;
+    padding: 0 10px;
+  }
+
+  .city_block span {
+    font-size: 14px;
+    padding: 4px 8px;
+  }
+
+  .auth_con {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .auth_con img {
+    max-width: 80%;
+  }
+
+  .auth_block .black_block {
+    font-size: 24px;
+    padding: 8px;
+  }
+
+  .info h1 {
+    font-size: 24px;
+  }
+
+  .info p {
+    font-size: 16px;
+  }
+
+  .gid h1 {
+    font-size: 32px;
+  }
+
+  .gid p {
+    font-size: 16px;
+  }
+
+  .mobile_con img {
+    width: 80px;
+  }
+
+  .typog h1,
+  .title_con h1 {
+    font-size: 24px;
+  }
+
+  .typog_block h3,
+  .typog_block p,
+  .title_con p {
+    font-size: 16px;
+  }
+
+  .mobile_block h1 {
+    font-size: 24px;
+  }
+
+  .mobile_block h3 {
+    font-size: 16px;
+  }
+
+  .header .black_block {
+    width: 100%;
+    position: relative;
+    height: auto;
+  }
+
+  header {
+    padding-bottom: 50px;
+  }
+}
+.header_top {
+  background-color: #000;
+  padding: 15px 0;
+}
+.nav_menu {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #000;
+  padding: 15px 20px;
+}
+
+.burger {
+  position: relative;
+  font-size: 28px;
+  color: #fff;
+  cursor: pointer;
+}
+
+.dropdown_menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: #000;
+  list-style: none;
+  margin: 0;
+  padding: 10px 0;
+  min-width: 180px;
+  border-radius: 6px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+
+.dropdown_menu li a {
+  display: block;
+  padding: 10px 15px;
+  color: #fff;
+  font-size: 16px;
+  text-decoration: none;
+  transition: background 0.3s;
+}
+
+.dropdown_menu li a:hover {
+  background: #660202;
+}
+
+.burger:hover .dropdown_menu {
+  display: block;
+}
+
+.phone a {
+  color: #fff;
+  font-size: 20px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.nav_menu > ul {
+  display: none;
+}
+.header_top.fixed {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+}

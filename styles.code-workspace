@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "../yehor/styles"
+		},
+		{
+			"path": "../yehor/images"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "styles"
+	}
+}
